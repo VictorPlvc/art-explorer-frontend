@@ -1,0 +1,28 @@
+@import url("./vendor/normalize.css");
+@import url("./vendor/fonts.css");
+
+:root {
+  --color-background: #f6f3ee;
+  --color-surface: #ffffff;
+  --color-text: #1d1b19;
+  --color-muted: #6b645c;
+  --color-accent: #9b2c2c;
+  --color-accent-dark: #7a1f1f;
+  --color-border: #ddd5ca;
+  --font-main: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+}

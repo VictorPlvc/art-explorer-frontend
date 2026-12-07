@@ -1,0 +1,59 @@
+.artwork-card {
+  height: 100%;
+  border-radius: 12px;
+  background-color: var(--color-surface);
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(29, 27, 25, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.artwork-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(29, 27, 25, 0.15);
+}
+
+.artwork-card__link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.artwork-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background-color: var(--color-border);
+}
+
+.artwork-card__info {
+  padding: 16px 20px 20px;
+}
+
+.artwork-card__title {
+  display: -webkit-box;
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.artwork-card__artist {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.artwork-card__date {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
