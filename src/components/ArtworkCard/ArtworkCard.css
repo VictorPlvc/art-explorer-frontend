@@ -1,4 +1,5 @@
 .artwork-card {
+  position: relative;
   height: 100%;
   border-radius: 12px;
   background-color: var(--color-surface);
@@ -56,4 +57,45 @@
   margin: 4px 0 0;
   color: var(--color-muted);
   font-size: 14px;
+}
+
+.artwork-card__action {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.92);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.artwork-card__action:hover {
+  background-color: #fff;
+  transform: scale(1.08);
+}
+
+.artwork-card__keyword {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  max-width: calc(100% - 88px);
+  padding: 8px 14px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.92);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }

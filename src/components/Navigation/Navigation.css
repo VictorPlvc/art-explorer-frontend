@@ -1,5 +1,8 @@
 .navigation__list {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
   gap: 24px;
   margin: 0;
   padding: 0;
@@ -39,7 +42,33 @@
   transform: scaleX(1);
 }
 
+
+.navigation__button {
+  padding: 10px 20px;
+  border: 1px solid var(--color-text);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.navigation__button:hover {
+  background-color: var(--color-text);
+  color: #fff;
+}
+
 @media screen and (max-width: 480px) {
+  .navigation__button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
   .navigation__list {
     gap: 16px;
   }
