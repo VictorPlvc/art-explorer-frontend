@@ -9,7 +9,9 @@ function SearchResults({
   searchStatus,
   hasMore,
   isLoadingMore,
+  savedObjectIds,
   onShowMore,
+  onSaveArtwork,
 }) {
   return (
     <section className="search-results" aria-live="polite">
@@ -33,7 +35,11 @@ function SearchResults({
           <ul className="search-results__list">
             {artworks.map((artwork) => (
               <li key={artwork.id}>
-                <ArtworkCard artwork={artwork} />
+                <ArtworkCard
+                  artwork={artwork}
+                  isSaved={savedObjectIds.has(artwork.id)}
+                  onSave={onSaveArtwork}
+                />
               </li>
             ))}
           </ul>

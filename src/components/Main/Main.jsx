@@ -9,8 +9,10 @@ function Main({
   searchStatus,
   hasMore,
   isLoadingMore,
+  savedObjectIds,
   onSearch,
   onShowMore,
+  onSaveArtwork,
 }) {
   return (
     <main className="main">
@@ -32,7 +34,9 @@ function Main({
           searchStatus={searchStatus}
           hasMore={hasMore}
           isLoadingMore={isLoadingMore}
+          savedObjectIds={savedObjectIds}
           onShowMore={onShowMore}
+          onSaveArtwork={onSaveArtwork}
         />
       )}
 

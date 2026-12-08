@@ -1,0 +1,68 @@
+.saved-artworks {
+  flex-grow: 1;
+}
+
+.saved-artworks__intro {
+  max-width: 1232px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 16px 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.saved-artworks__label {
+  margin: 0 0 16px;
+  color: var(--color-muted);
+  font-size: 16px;
+}
+
+.saved-artworks__title {
+  max-width: 640px;
+  margin: 0 0 24px;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.saved-artworks__keywords {
+  margin: 0;
+  font-size: 18px;
+}
+
+.saved-artworks__content {
+  max-width: 1232px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 48px 16px 80px;
+}
+
+.saved-artworks__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.saved-artworks__empty {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 18px;
+}
+
+@media screen and (max-width: 1024px) {
+  .saved-artworks__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .saved-artworks__title {
+    font-size: 28px;
+  }
+
+  .saved-artworks__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

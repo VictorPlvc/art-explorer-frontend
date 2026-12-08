@@ -20,3 +20,15 @@ export const SUGGESTED_QUERIES = ["Van Gogh", "samurai", "jaguar", "Monet", "map
 
 export const AUTHOR_GITHUB_URL = "https://github.com/VictorPlvc";
 export const MET_API_DOCS_URL = "https://metmuseum.github.io/";
+
+// Dirección de la API propia (back-end). En producción llega desde VITE_API_URL
+export const MAIN_API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
+
+// Clave de localStorage donde se guarda el JWT
+export const TOKEN_STORAGE_KEY = "art-explorer-jwt";
+
+// Palabras clave que se muestran completas en la página de obras guardadas
+export const VISIBLE_KEYWORDS_LIMIT = 2;
+export const MIN_PASSWORD_LENGTH = 8;
+export const MIN_NAME_LENGTH = 2;
+export const MAX_NAME_LENGTH = 30;
