@@ -1,0 +1,140 @@
+.artwork-page {
+  flex-grow: 1;
+  max-width: 1232px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 16px 80px;
+}
+
+.artwork-page__back {
+  display: inline-block;
+  margin-bottom: 32px;
+  color: var(--color-muted);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.artwork-page__back:hover {
+  color: var(--color-accent);
+}
+
+.artwork-page__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.artwork-page__image-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--color-surface);
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: opacity 0.2s ease;
+}
+
+.artwork-page__image-button:hover {
+  opacity: 0.9;
+}
+
+.artwork-page__image {
+  display: block;
+  width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.artwork-page__no-image {
+  display: block;
+  padding: 120px 16px;
+  color: var(--color-muted);
+}
+
+.artwork-page__title {
+  margin: 0 0 12px;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.artwork-page__artist {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.artwork-page__bio {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+}
+
+.artwork-page__details {
+  margin: 32px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.artwork-page__detail {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.artwork-page__term {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.artwork-page__value {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.artwork-page__external {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-accent);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.artwork-page__external:hover {
+  border-color: var(--color-accent);
+}
+
+.artwork-page__error {
+  max-width: 560px;
+  margin: 0 0 24px;
+  color: #b42318;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 900px) {
+  .artwork-page__content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .artwork-page__title {
+    font-size: 30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .artwork-page__detail {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}
